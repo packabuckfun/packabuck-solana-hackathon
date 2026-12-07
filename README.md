@@ -4,6 +4,14 @@
 
 Three Solana programs and an auditable daily price module. The programs run in the hosted LiteSVM simulation. No devnet or mainnet deployment is claimed. Balances, liquidity, price changes and awards in the demonstration are fictional.
 
+## Built during this hackathon
+
+**All Pack a Buck-specific Solana development in this submission was built during this hackathon.** This includes the three programs, the connected Solana prototype, scoped sessions and sponsor checks, executor and integration adapters, hosted simulation, and physical-card price collector and tests.
+
+Our pre-existing assets were the Pack a Buck brand, physical-card inventory, photographs and opening footage, community, and Base test application. The registered-account snapshot refers to that earlier Base application, not Solana adoption. The existing Base application is separate from this submission.
+
+We reuse Solana/Anchor/SPL tooling, LiteSVM, and Raydium, Metaplex and Switchboard components and local fixtures. Those dependencies are not original Pack a Buck work. Their inclusion does not imply endorsement or an active network integration.
+
 ## Read the source
 
 | Component | Source |
