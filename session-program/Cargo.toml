@@ -1,0 +1,17 @@
+[package]
+name = "pab-session"
+version = "0.1.0"
+edition = "2021"
+[workspace]
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "pab_session"
+[features]
+default = []
+devnet-permission = []
+[dependencies]
+solana-program = "=3.0.0"
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1

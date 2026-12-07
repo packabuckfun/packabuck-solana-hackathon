@@ -1,0 +1,4 @@
+.cache/
+datos-privados/
+__pycache__/
+*.pyc

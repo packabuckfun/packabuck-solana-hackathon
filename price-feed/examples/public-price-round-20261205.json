@@ -1,0 +1,588 @@
+{
+  "schema": 1,
+  "method": "automated-public-pages",
+  "dateUtc": "2026-12-05",
+  "configSha256": "66cde97be799c41dc1163f7fa2b554a3b352769a94bfb2a0c952f1d10cf0c0a6",
+  "capturedAt": 1796482317,
+  "sourceChecks": {
+    "cardstreet": {
+      "robotsEvidenceSha256": "e3847a9585cdeffb816125e2bef61fecec5bc801a37c7c2c5b4ec2bf70e11f03",
+      "termsEvidenceSha256": "b61e0bc2a395ab6e98deb92cd76f248a08aa076d0775bcef074ad237fcc52567"
+    },
+    "tcg-thailand": {
+      "robotsEvidenceSha256": "99b42a8ca75c1c69e41febe548f0f0b1f2536aeb8d82f9bb227b00d979344f84",
+      "termsEvidenceSha256": "007559278f940af647c6eebe6ad34b50c5b3edd4efecec68de926994613d53dd"
+    }
+  },
+  "sourceErrors": {},
+  "cards": [
+    {
+      "frozen": {
+        "policy": {
+          "version": 1,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "158/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 158/130",
+            "name": "Mew ex"
+          },
+          "currency": "THB",
+          "method": "equal-source-mean",
+          "kind": "active-ask",
+          "maxAgeSeconds": 86400,
+          "maxSpreadBps": 5000,
+          "sources": [
+            {
+              "id": "cardstreet",
+              "group": "cardstreet",
+              "url": "https://cardstreet.app/card/MA6-158-th"
+            },
+            {
+              "id": "tcg-thailand",
+              "group": "tcg-thailand",
+              "url": "https://www.tcgthailand.com/product/01a0b028-3ef8-70c7-8d78-af723634bc2c"
+            }
+          ]
+        },
+        "referenceHash": "eec5b735415d4a70f6c3295fb1fa732da2276865d3cbd3b18b73803cf628e16a"
+      },
+      "observations": [
+        {
+          "sourceId": "cardstreet",
+          "sourceUrl": "https://cardstreet.app/card/MA6-158-th",
+          "status": "verified",
+          "evidenceSha256": "6bbbf8470dc0c0a237610da88f1b27b60f2c913f4faec1e0519d5acd4aef8581",
+          "priceThb": "1200.00",
+          "listingId": "0e83c897-795c-42c1-a148-6226f19f2a17",
+          "visibleEligibleListings": 2,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "158/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 158/130",
+            "name": "Mew ex"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482290,
+          "effectiveAt": 1796482290
+        },
+        {
+          "sourceId": "tcg-thailand",
+          "sourceUrl": "https://www.tcgthailand.com/product/01a0b028-3ef8-70c7-8d78-af723634bc2c",
+          "status": "verified",
+          "evidenceSha256": "f525155d3d42d6b931d19cf4e01d30210d77e66286947e7b755f07e0ddf188f3",
+          "priceThb": "650.00",
+          "listingId": "01a0e29e-2d14-75b6-a36d-5eaadb68c468",
+          "visibleEligibleListings": 6,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "158/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 158/130",
+            "name": "Mew ex"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482294,
+          "effectiveAt": 1796482294
+        }
+      ],
+      "result": {
+        "status": "disputed",
+        "price": null,
+        "referenceHash": "eec5b735415d4a70f6c3295fb1fa732da2276865d3cbd3b18b73803cf628e16a",
+        "rows": [
+          {
+            "sourceId": "cardstreet",
+            "group": "cardstreet",
+            "sourceUrl": "https://cardstreet.app/card/MA6-158-th",
+            "price": "120000",
+            "observed": 1796482290,
+            "effectiveAt": 1796482290,
+            "evidenceSha256": "6bbbf8470dc0c0a237610da88f1b27b60f2c913f4faec1e0519d5acd4aef8581"
+          },
+          {
+            "sourceId": "tcg-thailand",
+            "group": "tcg-thailand",
+            "sourceUrl": "https://www.tcgthailand.com/product/01a0b028-3ef8-70c7-8d78-af723634bc2c",
+            "price": "65000",
+            "observed": 1796482294,
+            "effectiveAt": 1796482294,
+            "evidenceSha256": "f525155d3d42d6b931d19cf4e01d30210d77e66286947e7b755f07e0ddf188f3"
+          }
+        ]
+      },
+      "comparisonMeanThb": "925.00"
+    },
+    {
+      "frozen": {
+        "policy": {
+          "version": 1,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "166/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 166/130",
+            "name": "Mew ex"
+          },
+          "currency": "THB",
+          "method": "equal-source-mean",
+          "kind": "active-ask",
+          "maxAgeSeconds": 86400,
+          "maxSpreadBps": 5000,
+          "sources": [
+            {
+              "id": "cardstreet",
+              "group": "cardstreet",
+              "url": "https://cardstreet.app/card/MA6-166-th"
+            },
+            {
+              "id": "tcg-thailand",
+              "group": "tcg-thailand",
+              "url": "https://www.tcgthailand.com/product/01a0a605-242a-76f3-9f72-f78d31472b3c"
+            }
+          ]
+        },
+        "referenceHash": "e444136216caba17c2ff9e048c1060dacc41ddf7e0ebcaa84a6ad1ecee710e1c"
+      },
+      "observations": [
+        {
+          "sourceId": "cardstreet",
+          "sourceUrl": "https://cardstreet.app/card/MA6-166-th",
+          "status": "verified",
+          "evidenceSha256": "db1b42e08b547250980134c968a8d71d6d1d4b210563e8d6dcdf3195a63d97f6",
+          "priceThb": "699.00",
+          "listingId": "1fe45907-d02c-4090-9b49-f4e21c7c541e",
+          "visibleEligibleListings": 1,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "166/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 166/130",
+            "name": "Mew ex"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482296,
+          "effectiveAt": 1796482296
+        },
+        {
+          "sourceId": "tcg-thailand",
+          "sourceUrl": "https://www.tcgthailand.com/product/01a0a605-242a-76f3-9f72-f78d31472b3c",
+          "status": "verified",
+          "evidenceSha256": "942c2ff6eaa514db631583ba0e4bc4aa6898a39c960e6a796c4c6fd5f081c2d9",
+          "priceThb": "450.00",
+          "listingId": "01a16ddc-e175-7ded-95ed-c1289e0a7361",
+          "visibleEligibleListings": 10,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "166/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 166/130",
+            "name": "Mew ex"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482299,
+          "effectiveAt": 1796482299
+        }
+      ],
+      "result": {
+        "status": "verified",
+        "price": "57450",
+        "priceThb": "574.50",
+        "observed": 1796482299,
+        "sourceHash": "ed221bb03986834c71246fe777feb0d99d50576bb0cb5b9eeeb5b3decb83f24a",
+        "referenceHash": "e444136216caba17c2ff9e048c1060dacc41ddf7e0ebcaa84a6ad1ecee710e1c",
+        "evidence": {
+          "referenceHash": "e444136216caba17c2ff9e048c1060dacc41ddf7e0ebcaa84a6ad1ecee710e1c",
+          "currency": "THB",
+          "kind": "active-ask",
+          "method": "equal-source-mean",
+          "window": {
+            "observe": 1796428800,
+            "end": 1796515199
+          },
+          "rows": [
+            {
+              "sourceId": "cardstreet",
+              "group": "cardstreet",
+              "sourceUrl": "https://cardstreet.app/card/MA6-166-th",
+              "price": "69900",
+              "observed": 1796482296,
+              "effectiveAt": 1796482296,
+              "evidenceSha256": "db1b42e08b547250980134c968a8d71d6d1d4b210563e8d6dcdf3195a63d97f6"
+            },
+            {
+              "sourceId": "tcg-thailand",
+              "group": "tcg-thailand",
+              "sourceUrl": "https://www.tcgthailand.com/product/01a0a605-242a-76f3-9f72-f78d31472b3c",
+              "price": "45000",
+              "observed": 1796482299,
+              "effectiveAt": 1796482299,
+              "evidenceSha256": "942c2ff6eaa514db631583ba0e4bc4aa6898a39c960e6a796c4c6fd5f081c2d9"
+            }
+          ]
+        }
+      },
+      "comparisonMeanThb": "574.50"
+    },
+    {
+      "frozen": {
+        "policy": {
+          "version": 1,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "164/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 164/130",
+            "name": "Salamence ex"
+          },
+          "currency": "THB",
+          "method": "equal-source-mean",
+          "kind": "active-ask",
+          "maxAgeSeconds": 86400,
+          "maxSpreadBps": 5000,
+          "sources": [
+            {
+              "id": "cardstreet",
+              "group": "cardstreet",
+              "url": "https://cardstreet.app/card/MA6-164-th"
+            },
+            {
+              "id": "tcg-thailand",
+              "group": "tcg-thailand",
+              "url": "https://www.tcgthailand.com/product/01a0a605-2424-7ff9-8b80-e0cd9c006868"
+            }
+          ]
+        },
+        "referenceHash": "a6e06ff9199c751f1d40776f0a90e18f237b0df086de420e2dcc28814bd5e129"
+      },
+      "observations": [
+        {
+          "sourceId": "cardstreet",
+          "sourceUrl": "https://cardstreet.app/card/MA6-164-th",
+          "status": "verified",
+          "evidenceSha256": "492d3cb718e3fc9f57e98a3950431a13f3a5c3c2345a04e39da800ba9c2233ff",
+          "priceThb": "400.00",
+          "listingId": "7d3b92dc-23ad-48b5-8aae-6aa4be80e771",
+          "visibleEligibleListings": 2,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "164/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 164/130",
+            "name": "Salamence ex"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482301,
+          "effectiveAt": 1796482301
+        },
+        {
+          "sourceId": "tcg-thailand",
+          "sourceUrl": "https://www.tcgthailand.com/product/01a0a605-2424-7ff9-8b80-e0cd9c006868",
+          "status": "verified",
+          "evidenceSha256": "e638a3d52340b0511bfd6e48e9563871c55bb11b7eb81f5a1cc5f9069d0dc764",
+          "priceThb": "250.00",
+          "listingId": "01a0c9e9-8c32-7609-9d42-26999f82d4fd",
+          "visibleEligibleListings": 6,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "164/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 164/130",
+            "name": "Salamence ex"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482305,
+          "effectiveAt": 1796482305
+        }
+      ],
+      "result": {
+        "status": "verified",
+        "price": "32500",
+        "priceThb": "325.00",
+        "observed": 1796482305,
+        "sourceHash": "80ba2380b8d313451bbbee060a132c6a5d2ce045a7c9420480709f56ac21d6b0",
+        "referenceHash": "a6e06ff9199c751f1d40776f0a90e18f237b0df086de420e2dcc28814bd5e129",
+        "evidence": {
+          "referenceHash": "a6e06ff9199c751f1d40776f0a90e18f237b0df086de420e2dcc28814bd5e129",
+          "currency": "THB",
+          "kind": "active-ask",
+          "method": "equal-source-mean",
+          "window": {
+            "observe": 1796428800,
+            "end": 1796515199
+          },
+          "rows": [
+            {
+              "sourceId": "cardstreet",
+              "group": "cardstreet",
+              "sourceUrl": "https://cardstreet.app/card/MA6-164-th",
+              "price": "40000",
+              "observed": 1796482301,
+              "effectiveAt": 1796482301,
+              "evidenceSha256": "492d3cb718e3fc9f57e98a3950431a13f3a5c3c2345a04e39da800ba9c2233ff"
+            },
+            {
+              "sourceId": "tcg-thailand",
+              "group": "tcg-thailand",
+              "sourceUrl": "https://www.tcgthailand.com/product/01a0a605-2424-7ff9-8b80-e0cd9c006868",
+              "price": "25000",
+              "observed": 1796482305,
+              "effectiveAt": 1796482305,
+              "evidenceSha256": "e638a3d52340b0511bfd6e48e9563871c55bb11b7eb81f5a1cc5f9069d0dc764"
+            }
+          ]
+        }
+      },
+      "comparisonMeanThb": "325.00"
+    },
+    {
+      "frozen": {
+        "policy": {
+          "version": 1,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "183/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 183/130",
+            "name": "Darkrai & Cresselia LEGEND"
+          },
+          "currency": "THB",
+          "method": "equal-source-mean",
+          "kind": "active-ask",
+          "maxAgeSeconds": 86400,
+          "maxSpreadBps": 5000,
+          "sources": [
+            {
+              "id": "cardstreet",
+              "group": "cardstreet",
+              "url": "https://cardstreet.app/card/MA6-183-th"
+            },
+            {
+              "id": "tcg-thailand",
+              "group": "tcg-thailand",
+              "url": "https://www.tcgthailand.com/product/01a0b57e-8a75-799d-b197-5bd77f9a1a12"
+            }
+          ]
+        },
+        "referenceHash": "195a15bacc8d01ba65e6e72dc8deb2df441aacca96911e741c85e76b56b493a1"
+      },
+      "observations": [
+        {
+          "sourceId": "cardstreet",
+          "sourceUrl": "https://cardstreet.app/card/MA6-183-th",
+          "status": "verified",
+          "evidenceSha256": "ae82bf99e6acaf6995bd8f3a76125e9c8626161d5ac011d63f9b3253910c8ff7",
+          "priceThb": "886.00",
+          "listingId": "7fb1e8bf-de41-420a-b898-7dcd3a295903",
+          "visibleEligibleListings": 2,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "183/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 183/130",
+            "name": "Darkrai & Cresselia LEGEND"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482307,
+          "effectiveAt": 1796482307
+        },
+        {
+          "sourceId": "tcg-thailand",
+          "sourceUrl": "https://www.tcgthailand.com/product/01a0b57e-8a75-799d-b197-5bd77f9a1a12",
+          "status": "verified",
+          "evidenceSha256": "f254c487ec1c62190037c77fd544e9f1f1325cb5551be1f100f282ec35c100fd",
+          "priceThb": "450.00",
+          "listingId": "01a1ace2-19e5-7b62-85fc-031b33b23615",
+          "visibleEligibleListings": 3,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "183/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 183/130",
+            "name": "Darkrai & Cresselia LEGEND"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482310,
+          "effectiveAt": 1796482310
+        }
+      ],
+      "result": {
+        "status": "disputed",
+        "price": null,
+        "referenceHash": "195a15bacc8d01ba65e6e72dc8deb2df441aacca96911e741c85e76b56b493a1",
+        "rows": [
+          {
+            "sourceId": "cardstreet",
+            "group": "cardstreet",
+            "sourceUrl": "https://cardstreet.app/card/MA6-183-th",
+            "price": "88600",
+            "observed": 1796482307,
+            "effectiveAt": 1796482307,
+            "evidenceSha256": "ae82bf99e6acaf6995bd8f3a76125e9c8626161d5ac011d63f9b3253910c8ff7"
+          },
+          {
+            "sourceId": "tcg-thailand",
+            "group": "tcg-thailand",
+            "sourceUrl": "https://www.tcgthailand.com/product/01a0b57e-8a75-799d-b197-5bd77f9a1a12",
+            "price": "45000",
+            "observed": 1796482310,
+            "effectiveAt": 1796482310,
+            "evidenceSha256": "f254c487ec1c62190037c77fd544e9f1f1325cb5551be1f100f282ec35c100fd"
+          }
+        ]
+      },
+      "comparisonMeanThb": "668.00"
+    },
+    {
+      "frozen": {
+        "policy": {
+          "version": 1,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "146/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 146/130",
+            "name": "Galarian Meowth"
+          },
+          "currency": "THB",
+          "method": "equal-source-mean",
+          "kind": "active-ask",
+          "maxAgeSeconds": 86400,
+          "maxSpreadBps": 5000,
+          "sources": [
+            {
+              "id": "cardstreet",
+              "group": "cardstreet",
+              "url": "https://cardstreet.app/card/MA6-146-th"
+            },
+            {
+              "id": "tcg-thailand",
+              "group": "tcg-thailand",
+              "url": "https://www.tcgthailand.com/product/01a0a605-23f2-7c85-a049-30e3c24ca189"
+            }
+          ]
+        },
+        "referenceHash": "4e310a8df67ca451daaa485194b123a235e1cfb5535a1170d1abfc7cbe2603e3"
+      },
+      "observations": [
+        {
+          "sourceId": "cardstreet",
+          "sourceUrl": "https://cardstreet.app/card/MA6-146-th",
+          "status": "verified",
+          "evidenceSha256": "9e9808121fd05dd058e78197166d72285c57aaac24d2bffbcfa9f2f7df75842d",
+          "priceThb": "242.00",
+          "listingId": "259eb38c-1eb3-48de-8b79-4076bf626c2e",
+          "visibleEligibleListings": 1,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "146/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 146/130",
+            "name": "Galarian Meowth"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482313,
+          "effectiveAt": 1796482313
+        },
+        {
+          "sourceId": "tcg-thailand",
+          "sourceUrl": "https://www.tcgthailand.com/product/01a0a605-23f2-7c85-a049-30e3c24ca189",
+          "status": "verified",
+          "evidenceSha256": "30edc01efbf1ff1b18ba8478e7183ef6907e9c7949e76aad048f59ccda3590c1",
+          "priceThb": "60.00",
+          "listingId": "01a22c28-941a-7bd1-85da-9de20f683b21",
+          "visibleEligibleListings": 9,
+          "edition": {
+            "set": "MA6",
+            "language": "th",
+            "number": "146/130",
+            "condition": "NM",
+            "grading": "raw",
+            "variant": "30th Celebration 146/130",
+            "name": "Galarian Meowth"
+          },
+          "currency": "THB",
+          "kind": "active-ask",
+          "available": true,
+          "observed": 1796482317,
+          "effectiveAt": 1796482317
+        }
+      ],
+      "result": {
+        "status": "disputed",
+        "price": null,
+        "referenceHash": "4e310a8df67ca451daaa485194b123a235e1cfb5535a1170d1abfc7cbe2603e3",
+        "rows": [
+          {
+            "sourceId": "cardstreet",
+            "group": "cardstreet",
+            "sourceUrl": "https://cardstreet.app/card/MA6-146-th",
+            "price": "24200",
+            "observed": 1796482313,
+            "effectiveAt": 1796482313,
+            "evidenceSha256": "9e9808121fd05dd058e78197166d72285c57aaac24d2bffbcfa9f2f7df75842d"
+          },
+          {
+            "sourceId": "tcg-thailand",
+            "group": "tcg-thailand",
+            "sourceUrl": "https://www.tcgthailand.com/product/01a0a605-23f2-7c85-a049-30e3c24ca189",
+            "price": "6000",
+            "observed": 1796482317,
+            "effectiveAt": 1796482317,
+            "evidenceSha256": "30edc01efbf1ff1b18ba8478e7183ef6907e9c7949e76aad048f59ccda3590c1"
+          }
+        ]
+      },
+      "comparisonMeanThb": "151.00"
+    }
+  ],
+  "networkTransactionsEnabled": false,
+  "eligibleForSettlement": false
+}

@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "series": "weekly-cards-public-asks-v1",
+  "shippingIncluded": false,
+  "selectionRule": "lowest-visible-raw-NM-active-ask-per-source",
+  "sources": {
+    "cardstreet": {
+      "origin": "https://cardstreet.app",
+      "termsUrl": "https://cardstreet.app/terms",
+      "termsSha256": "6331c3c6f4c00327e11695e80f81d48d715ca76a51003ec2e322070780eb3acb",
+      "reviewedUtc": "2026-12-05",
+      "note": "Limited public pages; no private API. Recheck terms and robots daily."
+    },
+    "tcg-thailand": {
+      "origin": "https://www.tcgthailand.com",
+      "termsUrl": "https://www.tcgthailand.com/term-condition",
+      "termsSha256": "c3ca83344272b46226bc391e2d364c8650fbf211db13d6b1f501deab091ed24a",
+      "reviewedUtc": "2026-12-05",
+      "note": "Public product pages; reviewed sections 1-8 contain no automated-read prohibition. Recheck terms and robots daily."
+    }
+  },
+  "policies": [
+    {
+      "version": 1,
+      "edition": {
+        "set": "MA6",
+        "language": "th",
+        "number": "158/130",
+        "condition": "NM",
+        "grading": "raw",
+        "variant": "30th Celebration 158/130",
+        "name": "Mew ex"
+      },
+      "currency": "THB",
+      "method": "equal-source-mean",
+      "kind": "active-ask",
+      "maxAgeSeconds": 86400,
+      "maxSpreadBps": 5000,
+      "sources": [
+        {
+          "id": "cardstreet",
+          "group": "cardstreet",
+          "url": "https://cardstreet.app/card/MA6-158-th"
+        },
+        {
+          "id": "tcg-thailand",
+          "group": "tcg-thailand",
+          "url": "https://www.tcgthailand.com/product/01a0b028-3ef8-70c7-8d78-af723634bc2c"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "edition": {
+        "set": "MA6",
+        "language": "th",
+        "number": "166/130",
+        "condition": "NM",
+        "grading": "raw",
+        "variant": "30th Celebration 166/130",
+        "name": "Mew ex"
+      },
+      "currency": "THB",
+      "method": "equal-source-mean",
+      "kind": "active-ask",
+      "maxAgeSeconds": 86400,
+      "maxSpreadBps": 5000,
+      "sources": [
+        {
+          "id": "cardstreet",
+          "group": "cardstreet",
+          "url": "https://cardstreet.app/card/MA6-166-th"
+        },
+        {
+          "id": "tcg-thailand",
+          "group": "tcg-thailand",
+          "url": "https://www.tcgthailand.com/product/01a0a605-242a-76f3-9f72-f78d31472b3c"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "edition": {
+        "set": "MA6",
+        "language": "th",
+        "number": "164/130",
+        "condition": "NM",
+        "grading": "raw",
+        "variant": "30th Celebration 164/130",
+        "name": "Salamence ex"
+      },
+      "currency": "THB",
+      "method": "equal-source-mean",
+      "kind": "active-ask",
+      "maxAgeSeconds": 86400,
+      "maxSpreadBps": 5000,
+      "sources": [
+        {
+          "id": "cardstreet",
+          "group": "cardstreet",
+          "url": "https://cardstreet.app/card/MA6-164-th"
+        },
+        {
+          "id": "tcg-thailand",
+          "group": "tcg-thailand",
+          "url": "https://www.tcgthailand.com/product/01a0a605-2424-7ff9-8b80-e0cd9c006868"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "edition": {
+        "set": "MA6",
+        "language": "th",
+        "number": "183/130",
+        "condition": "NM",
+        "grading": "raw",
+        "variant": "30th Celebration 183/130",
+        "name": "Darkrai & Cresselia LEGEND"
+      },
+      "currency": "THB",
+      "method": "equal-source-mean",
+      "kind": "active-ask",
+      "maxAgeSeconds": 86400,
+      "maxSpreadBps": 5000,
+      "sources": [
+        {
+          "id": "cardstreet",
+          "group": "cardstreet",
+          "url": "https://cardstreet.app/card/MA6-183-th"
+        },
+        {
+          "id": "tcg-thailand",
+          "group": "tcg-thailand",
+          "url": "https://www.tcgthailand.com/product/01a0b57e-8a75-799d-b197-5bd77f9a1a12"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "edition": {
+        "set": "MA6",
+        "language": "th",
+        "number": "146/130",
+        "condition": "NM",
+        "grading": "raw",
+        "variant": "30th Celebration 146/130",
+        "name": "Galarian Meowth"
+      },
+      "currency": "THB",
+      "method": "equal-source-mean",
+      "kind": "active-ask",
+      "maxAgeSeconds": 86400,
+      "maxSpreadBps": 5000,
+      "sources": [
+        {
+          "id": "cardstreet",
+          "group": "cardstreet",
+          "url": "https://cardstreet.app/card/MA6-146-th"
+        },
+        {
+          "id": "tcg-thailand",
+          "group": "tcg-thailand",
+          "url": "https://www.tcgthailand.com/product/01a0a605-23f2-7c85-a049-30e3c24ca189"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "source": "SASOM",
+      "reason": "Automated extraction requires written permission",
+      "termsUrl": "https://help.sasom.co.th/en/articles/sasom-terms-conditions-5329840986009"
+    },
+    {
+      "source": "Luma",
+      "reason": "Unauthorized automated extraction prohibited; also aggregates upstream sources",
+      "termsUrl": "https://lumatcg.com/en/terms"
+    }
+  ]
+}

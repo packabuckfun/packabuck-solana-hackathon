@@ -1,0 +1,29 @@
+name: Reproduce public card prices
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  offline-price-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: price-feed
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Prepare local test directory
+        run: python -c "from pathlib import Path; Path('.cache').mkdir(exist_ok=True)"
+      - name: Public-page parser and daily collector fixtures
+        run: python -m unittest discover -s tests -p test_daily_multisource.py -v
+      - name: Price validation, evidence and repeatability
+        run: node --test chain-tests/price-consensus.test.mjs chain-tests/multi-source-archive.test.mjs chain-tests/daily-price-source.test.mjs chain-tests/price-review.test.mjs
+      - name: Reproduce five captured public means
+        run: node scripts/verify-price-example.mjs

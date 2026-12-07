@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "networkEnabled": false,
+  "guestSessions": 2,
+  "isolatedBalances": true,
+  "isolatedCards": true,
+  "isolatedPredict": true,
+  "recoveredAfterWorkerRestart": true,
+  "participantReceipts": 73,
+  "uniqueReceipts": 73,
+  "awardsClaimed": 5,
+  "ownerSignatures": 1,
+  "personalSolUsed": 0,
+  "privateSourceDownloadBlocked": true,
+  "crossSiteBlocked": true,
+  "forgedVisitorBlocked": true,
+  "videoRange": true,
+  "cardImages": 100,
+  "description": "Recorded integration evidence; fictional accounts and local Solana VM"
+}

@@ -1,0 +1,10 @@
+target/
+target-build/
+.cache/
+.tools/
+keys/
+.env*
+*keypair*
+*.db
+*.sqlite*
+datos-privados/
